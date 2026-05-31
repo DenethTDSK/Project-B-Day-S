@@ -1,0 +1,159 @@
+.totoro {
+  --size: 150px;
+  position: relative;
+  height: calc(var(--size) * 1.9);
+  width: calc(var(--size) * 1.35);
+}
+
+.totoro div,
+.totoro div::before,
+.totoro div::after {
+  position: absolute;
+  content: "";
+}
+
+.totoro .belly {
+  background: #e1db9d;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  top: calc(var(--size) * 0.72);
+  left: calc(var(--size) * 0.15);
+}
+
+.totoro .legs {
+  background: #72705f;
+  width: calc(var(--size) * 0.8);
+  height: calc(var(--size) * 0.7);
+  border-radius: 20%;
+  top: calc(var(--size) * 1.22);
+  left: calc(var(--size) * 0.25);
+}
+
+.totoro .head {
+  background: #72705f;
+  width: calc(var(--size) * 0.75);
+  height: calc(var(--size) * 0.7);
+  border-radius: 50%;
+  left: calc(var(--size) * 0.27);
+  top: calc(var(--size) * 0.22);
+}
+
+.totoro .body {
+  background: #72705f;
+  width: calc(var(--size) * 1.2);
+  height: calc(var(--size) * 1.5);
+  border-radius: 50% 50% 40% 40%;
+  top: calc(var(--size) * 0.37);
+  left: calc(var(--size) * 0.05);
+}
+
+.totoro .left-arm {
+  background: #72705f;
+  width: calc(var(--size) * 0.4);
+  height: calc(var(--size) * 0.88);
+  border-radius: 50% 0% 0% 50%;
+  top: calc(var(--size) * 0.58);
+  transform: rotate(18deg);
+}
+
+.totoro .right-arm {
+  background: #72705f;
+  width: calc(var(--size) * 0.4);
+  height: calc(var(--size) * 0.88);
+  border-radius: 0% 50% 50% 0%;
+  top: calc(var(--size) * 0.58);
+  left: calc(var(--size) * 0.9);
+  transform: rotate(-18deg);
+}
+
+.totoro .ears {
+  background: #72705f;
+  width: calc(var(--size) * 0.15);
+  height: calc(var(--size) * 0.3);
+  border-radius: 50%;
+  left: calc(var(--size) * 0.37);
+  box-shadow: calc(var(--size) * 0.41) 0 0 0 #72705f;
+}
+
+.totoro .eyes {
+  background: white;
+  border-radius: 50%;
+  width: calc(var(--size) * 0.1);
+  height: calc(var(--size) * 0.1);
+  top: calc(var(--size) * 0.42);
+  left: calc(var(--size) * 0.38);
+  box-shadow: calc(var(--size) * 0.44) 0 0 0 white;
+}
+
+.totoro .eyes::after {
+  background: black;
+  width: calc(var(--size) * 0.05);
+  height: calc(var(--size) * 0.05);
+  border-radius: 50%;
+  top: 25%;
+  left: 35%;
+  box-shadow: calc(var(--size) * 0.416) 0 0 0 black;
+}
+
+.totoro .nose {
+  width: 0;
+  height: 0;
+  border-top: calc(var(--size) * 0.05) solid black;
+  border-left: calc(var(--size) * 0.06) solid transparent;
+  border-right: calc(var(--size) * 0.06) solid transparent;
+  top: calc(var(--size) * 0.5);
+  left: calc(var(--size) * 0.59);
+}
+
+.totoro .nose-bridge {
+  width: calc(var(--size) * 0.25);
+  height: calc(var(--size) * 0.2);
+  background: #72705f;
+  top: calc(var(--size) * 0.43);
+  left: calc(var(--size) * 0.53);
+  border-radius: 40%;
+  box-shadow: inset 0 calc(var(--size) * 0.01) 0 0 #47463b;
+}
+
+.totoro .whiskers {
+  background: black;
+  width: calc(var(--size) * 0.2);
+  height: calc(var(--size) * 0.01);
+  top: calc(var(--size) * 0.5);
+  left: calc(var(--size) * 0.15);
+  box-shadow: calc(var(--size) * 0.8) 0 0 0 black;
+}
+
+.totoro .whiskers::after {
+  background: black;
+  width: calc(var(--size) * 0.2);
+  height: calc(var(--size) * 0.01);
+  box-shadow: calc(var(--size) * 0.8) 0 0 0 black;
+  transform: rotate(10deg);
+  top: calc(var(--size) * -0.07);
+}
+
+.totoro .whiskers::before {
+  background: black;
+  width: calc(var(--size) * 0.2);
+  height: calc(var(--size) * 0.01);
+  box-shadow: calc(var(--size) * 0.8) 0 0 0 black;
+  transform: rotate(-10deg);
+  top: calc(var(--size) * 0.07);
+}
+
+.totoro .belly-arrows {
+  font-size: calc(var(--size) * 0.16);
+  top: calc(var(--size) * 0.78);
+  left: calc(var(--size) * 0.57);
+  color: #72705f;
+  transform: scale(1.6, 1);
+  text-shadow:
+    calc(var(--size) * 0.13) calc(var(--size) * 0.02) #72705f,
+    calc(var(--size) * -0.13) calc(var(--size) * 0.02) #72705f,
+    calc(var(--size) * 0.07) calc(var(--size) * 0.17) #72705f,
+    calc(var(--size) * -0.07) calc(var(--size) * 0.17) #72705f,
+    calc(var(--size) * -0.2) calc(var(--size) * 0.19) #72705f,
+    calc(var(--size) * 0.2) calc(var(--size) * 0.19) #72705f;
+}
